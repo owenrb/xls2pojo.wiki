@@ -54,7 +54,8 @@ Multiple markers or hints is also possible.
 
 
     @Sheet(value = "BO2017",  // the source worksheet name
-    		scanPackage = "io.owenrbee.xls.xls2pojo.model") // the Java package name where BusinessUnit, Account, and Employee classes are declared
+                // the Java package name where BusinessUnit, Account, and Employee classes are declared
+    		scanPackage = "io.owenrbee.xls.xls2pojo.model") // 
     public class Placeholder {
     	
     	@Subscribe
