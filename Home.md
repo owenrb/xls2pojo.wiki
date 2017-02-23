@@ -1,7 +1,7 @@
 # XLS2POJO Explained
 The **xls2pojo** allows transforming of MS Excel (XLS) rows into Java objects, and the data-structure composition can be manage via simple observer implementation (thanks to Google/Guava EventBus).
 # Example Scenario
-Given the spreadsheet below, the row from 5 to 20  can be represented by 3 distinct classes: `BusinessUnit`, `Account`, and `Employee`. By looking at the values in column C, the class name mapping is straight forward. For example, if the cell value is "Business Unit" it should be mapped to its logical class, in this case, the `BusinessUnit.java`. The same goes to "Account" and "Employee" rows, it should be mapped to its corresponding class, `Account.java` and `Employee.java` respectively.
+Given the spreadsheet below, the row from 5 to 20  can be represented by 3 distinct classes: `BusinessUnit`, `Account`, and `Employee`. By looking at the values in column C, the class name mapping is straight forward. For example, if the cell value is "Business Unit" it should be mapped to its logical class, in this case, the `BusinessUnit.java`. The same goes to "Account" and "Employee" rows, they should be mapped to their corresponding class, `Account.java` and `Employee.java` respectively.
 
 ![](https://github.com/owenrb/xls2pojo/blob/master/res/img/mapping.png)
 
