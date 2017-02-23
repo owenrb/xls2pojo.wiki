@@ -55,28 +55,25 @@ Multiple markers or hints is also possible.
 
     @Sheet(value = "BO2017",  // the source worksheet name
             // the Java package name where BusinessUnit, Account, and Employee classes are declared
-    		scanPackage = "io.owenrbee.xls.xls2pojo.model") // 
+    		scanPackage = "io.owenrbee.xls.xls2pojo.model") 
     public class Placeholder {
     	
     	@Subscribe
     	public void subscribeBusinessUnit(BusinessUnit businessUnit) {
     		
-    		// this method will be invoked if a business unit row is detected
-    		
+    		// this method will be invoked if a business unit row is detected 		
     	}
     	
     	@Subscribe
     	public void subscribeAccount(Account account) {
     
     		// this method will be invoked if an account row is detected
-    		
     	}
     	
     	@Subscribe
     	public void subscribeEmployee(Employee employee) {
     
     		// this method will be invoked if an employee row is detected
-    		
     	}
     
 ### Reading and Parsing the XLS file.
@@ -84,3 +81,4 @@ Multiple markers or hints is also possible.
     		Parser parser = new Parser(xlsInputStream);
     		Placeholder result = parser.read(Placeholder.class);
 
+Download the source code for the complete implementation of the test case.
