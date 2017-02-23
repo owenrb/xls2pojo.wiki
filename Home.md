@@ -5,7 +5,7 @@ Given the spreadsheet below, the row from 5 to 20  can be represented by 3 disti
 
 ![](https://github.com/owenrb/xls2pojo/blob/master/res/img/mapping.png)
 
-### Defining Target POJO Class
+### Annotations for the POJO Class
 
 It is a business unit if the value at column "C" is equals to "Business Unit".
 
@@ -50,3 +50,36 @@ Multiple markers or hints is also possible.
     	@Cell(value = "E", format="dd-MMM-yyyy")
     	private Date contractEndDate;
     
+### Placeholder and Observer
+
+
+    @Sheet(value = "BO2017",  // the source worksheet name
+    		scanPackage = "io.owenrbee.xls.xls2pojo.model") // the Java package name where BusinessUnit, Account, and Employee classes are declared
+    public class Placeholder {
+    	
+    	@Subscribe
+    	public void subscribeBusinessUnit(BusinessUnit businessUnit) {
+    		
+    		// this method will be invoked if a business unit row is detected
+    		
+    	}
+    	
+    	@Subscribe
+    	public void subscribeAccount(Account account) {
+    
+    		// this method will be invoked if an account row is detected
+    		
+    	}
+    	
+    	@Subscribe
+    	public void subscribeEmployee(Employee employee) {
+    
+    		// this method will be invoked if an employee row is detected
+    		
+    	}
+    
+### Reading and Parsing the XLS file.
+
+    		Parser parser = new Parser(xlsInputStream);
+    		Placeholder result = parser.read(Placeholder.class);
+
