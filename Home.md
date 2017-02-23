@@ -50,7 +50,7 @@ Multiple markers or hints is also possible.
     	@Cell(value = "E", format="dd-MMM-yyyy")
     	private Date contractEndDate;
     
-### Placeholder and Observer
+### Placeholder and Observers
 
 
     @Sheet(value = "BO2017",  // the source worksheet name
